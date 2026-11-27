@@ -56,3 +56,7 @@ The 1,598,937-byte static JSON subset transferred as 110,529 bytes with gzip. Th
 Fresh HTTPS responses matched local artifacts by SHA-256. Current HTML: 241f597193eede630d2bb396c8aeab5889ccf97277e4deff565a31390ece6beb. app.js: 8f64d9036562e89c01851954c5f6afd2adb2f6774595113f6d8b566a36c79d8b. data.json: bbed1b0c5fc352730d8e5e703fed002ab3d0072bc687f5646e0e960ea061151c. Full outputs: 3d5c2da6e0e8ce3db9607c48830b37788e925a1cdcd37f62d6cdcb97ac45638c.
 
 Only the explicit reviewed public allowlist is published: own code/docs, constructed fixtures, actual public-key/signature outputs, selected MIT upstream source/public verification roots, and OFL fonts. No PDF, private key, production credential, resume, private correspondence, root tracker or QA screenshots are in the repository. The page visibly credits Codex assistance. UI review: 20/24; see website/UI-REVIEW.md for individual findings and the Unslop credit.
+
+## Later visible-toolbar follow-up
+
+A whole-document native IAB axe run with WYSIWYG controls visible found and verified repairs for the editing-tools landmark, Heading select label and Font/Heading field contrast. The final scoped run has zero violations, 51 passing rules and nine incomplete contrast nodes. Incomplete SVG items and unperformed speech/print/full-formatting coverage remain explicit. This frontend utility repair follows the dated PageSpeed run above and is not a new performance measurement.

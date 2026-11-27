@@ -1003,3 +1003,12 @@ textarea {
 .large-type .anatomy svg {
   display: none;
 }
+#ui-edit-bar select {
+  min-height: 44px;
+  color: #26333d !important;
+  background: #eef1f3 !important;
+}
+#border-panel label,
+#border-panel span {
+  color: #26333d !important;
+}
