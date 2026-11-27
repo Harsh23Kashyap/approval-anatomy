@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A recorded Countersign study: complete approval manifests, harmless formatting changes, replayed proofs, and the limits of a valid signature."
+    />
+    <title>Approval Anatomy — what did the signature approve?</title>
+    <link
+      rel="preload"
+      href="fonts/chivo-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      /* STYLE */
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#case-desk">Skip to approval inspector</a>
+    <main id="ui-content">
+      <header class="shell navigation">
+        <a href="#" class="wordmark" aria-label="Approval Anatomy home"
+          ><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+            <path d="M3 6h16v16H3zM9 2h16v16M8 14l4 4L23 7" /></svg
+          >Approval Anatomy</a
+        >
+        <nav aria-label="Sections">
+          <a href="#results">Results</a><a href="#case-desk">Inspector</a
+          ><a href="#method">Method</a>
+        </nav>
+        <button id="theme-toggle" type="button">Light theme</button>
+      </header>
+      <section class="shell hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">An application study of I-HITL / Countersign</p>
+          <h1 id="page-title">What did the signature approve?</h1>
+          <p class="intro">
+            The signature can be valid while the action is wrong. I tested the
+            handoff between a signed approval and an application’s execution
+            gate.
+          </p>
+          <a class="primary" href="#case-desk"
+            >Inspect a recorded approval <span aria-hidden="true">↘</span></a
+          >
+          <p class="boundary">
+            <strong>Software keys. Simulated approval.</strong> This study does
+            not establish human presence or trusted hardware.
+          </p>
+        </div>
+        <figure class="anatomy">
+          <div class="diagram-title">
+            <span>Signed → checked → consumed</span
+            ><span class="mono">A nonexecuting handoff</span>
+          </div>
+          <svg
+            id="trust-scene"
+            viewBox="0 0 620 420"
+            role="img"
+            aria-labelledby="scene-title scene-desc"
+          >
+            <title id="scene-title">Three layers of an approval handoff</title>
+            <desc id="scene-desc">
+              A complete action manifest is signed. The native verifier checks
+              its signature and request state. An application then compares the
+              action and consumes the approved reference once. The trusted
+              device and human are emulated here.
+            </desc>
+            <g class="diagram-back">
+              <path
+                class="faint"
+                d="M90 112l170-72 264 112-170 72zM90 190l170-72 264 112-170 72zM90 268l170-72 264 112-170 72z"
+              />
+              <path class="dash" d="M90 112v156M354 224v156M524 152v156" />
+            </g>
+            <g class="motion-layer" data-step="0">
+              <path class="plate" d="M90 84l170-72 264 112-170 72z" />
+              <path class="accent-line" d="M128 92l132-56 216 92" />
+              <path
+                class="sheet-line"
+                d="M165 105l67 28M194 93l126 54M224 80l126 54M254 68l126 54"
+              />
+              <path class="notch" d="M344 178l10 4 11-5" />
+              <text x="76" y="42">01</text>
+              <text x="388" y="62">Complete manifest</text>
+            </g>
+            <g class="motion-layer" data-step="1">
+              <path class="plate" d="M90 188l170-72 264 112-170 72z" />
+              <path class="accent-line" d="M183 183l33-14 102 43-33 14z" />
+              <path class="check" d="M235 197l14 6 31-14" />
+              <path class="sheet-line" d="M337 222l47 20M365 210l47 20" />
+              <text x="54" y="190">02</text>
+              <text x="452" y="194">Verify</text>
+            </g>
+            <g class="motion-layer" data-step="2">
+              <path class="plate" d="M90 292l170-72 264 112-170 72z" />
+              <path class="accent-fill" d="M240 282l33-14 60 26-33 14z" />
+              <path class="faint" d="M181 295l54 23M330 287l54 23" />
+              <path
+                class="interlock"
+                d="M281 304v31l21 9v-31M281 335l-22 10 21 9 22-10"
+              />
+              <text x="54" y="294">03</text>
+              <text x="408" y="364">Consume once</text>
+            </g>
+          </svg>
+          <figcaption>
+            The paper assumes faithful execution. This desk inspects an adapter
+            that makes the approved fields explicit.
+          </figcaption>
+          <div class="motion-controls">
+            <button id="replay-motion" type="button">Replay handoff</button
+            ><button id="pause-motion" type="button" aria-pressed="false">
+              Pause motion</button
+            ><span id="motion-state" class="quiet" role="status"
+              >Finite animation</span
+            >
+          </div>
+        </figure>
+      </section>
+      <section
+        id="results"
+        class="shell research-section"
+        aria-labelledby="results-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">01 / Recorded evidence</p>
+          <h2 id="results-title">Formatting changed. The action didn’t.</h2>
+          <p>
+            On the 608 held-out constructed cases, canonical manifests kept 64
+            legitimate requests that byte equality rejected. Both rejected every
+            in-scope mismatched or repeated action.
+          </p>
+        </div>
+        <dl class="numbers">
+          <div>
+            <dt>Formatting-only requests recovered</dt>
+            <dd>64 <span>/ 64</span></dd>
+          </div>
+          <div>
+            <dt>Wrong actions accepted by canonical</dt>
+            <dd>0 <span>/ 512</span></dd>
+          </div>
+          <div>
+            <dt>Subverted signer still accepted</dt>
+            <dd>32 <span>/ 32</span></dd>
+          </div>
+        </dl>
+        <div class="research-grid">
+          <figure class="results-figure">
+            <!-- CHART -->
+            <figcaption>
+              Constructed conformance cases, not a real-world attack-rate
+              estimate. “Text only” is a deliberately lossy integration; it is
+              not the Countersign verifier.
+            </figcaption>
+          </figure>
+          <div class="finding">
+            <p class="eyebrow">The strong comparison</p>
+            <h3>
+              Complete bytes bind well.<br />Canonical bytes travel better.
+            </h3>
+            <p>
+              The byte baseline signs every field and uses the same one-use
+              execution ledger. Its 64 extra rejections came only from key order
+              and whitespace.
+            </p>
+            <p>
+              The negative control matters: when the simulated signer approves
+              the wrong action, neither manifest can recover the hidden human
+              intention.
+            </p>
+            <a href="downloads/FINDINGS.md">Read findings and limitations</a>
+          </div>
+        </div>
+        <details>
+          <summary>Exact counts for all five adapters</summary>
+          <!-- TABLE -->
+        </details>
+      </section>
+      <section
+        id="case-desk"
+        class="shell research-section"
+        tabindex="-1"
+        aria-labelledby="inspector-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">02 / Approval inspector</p>
+          <h2 id="inspector-title">Follow the fields to the execution gate.</h2>
+          <p>
+            Replay 120 saved examples, one of eight instances from each
+            template. The results below were recorded from the real native API.
+            You can also check their signatures locally in your browser.
+          </p>
+        </div>
+        <div id="load-state" role="status">Loading recorded examples…</div>
+        <div id="load-error" hidden>
+          <p>
+            Recorded examples could not load. Check the connection and reload.
+          </p>
+          <button id="reload-data" type="button">Reload examples</button>
+        </div>
+        <div id="desk" hidden>
+          <div
+            id="templates"
+            class="template-tabs"
+            role="group"
+            aria-label="Action template"
+          ></div>
+          <div class="desk-layout">
+            <section class="case-selector" aria-label="Recorded cases">
+              <label for="case-search">Find a case</label
+              ><input
+                id="case-search"
+                type="search"
+                placeholder="Parameter, replay, whitespace…"
+                autocomplete="off"
+              /><label for="case-category">Case category</label
+              ><select id="case-category">
+                <option value="all">All categories</option>
+                <option value="legitimate">Legitimate changes</option>
+                <option value="mismatch">Mismatches and invalid input</option>
+                <option value="lifecycle">Lifecycle checks</option>
+                <option value="boundary">Outside the trust assumptions</option>
+              </select>
+              <p id="case-count" class="quiet" role="status"></p>
+              <ul id="case-list"></ul>
+              <div id="empty-state" hidden>
+                <p>No cases match those filters.</p>
+                <button id="reset-filters" type="button">Reset filters</button>
+              </div>
+            </section>
+            <section
+              id="selected-case"
+              class="case-detail"
+              aria-labelledby="case-title"
+            >
+              <div class="case-header">
+                <div>
+                  <p id="case-scope" class="eyebrow"></p>
+                  <h3 id="case-title"></h3>
+                </div>
+                <span id="expected" class="expected"></span>
+              </div>
+              <p id="case-explanation"></p>
+              <div
+                id="adapters"
+                class="adapter-tabs"
+                role="group"
+                aria-label="Application adapter"
+              ></div>
+              <div class="result-strip" id="decision-strip" role="status"></div>
+              <div class="comparison">
+                <section>
+                  <h4>Action at approval time</h4>
+                  <p class="quiet">
+                    The selected adapter’s signed bytes are below
+                  </p>
+                  <dl id="approved-fields" class="fields"></dl>
+                </section>
+                <section>
+                  <h4>What was submitted</h4>
+                  <p class="quiet">Candidate at the execution gate</p>
+                  <dl id="candidate-fields" class="fields"></dl>
+                </section>
+              </div>
+              <p class="quiet">
+                Core action fields and any changed context are shown above.
+                Complete-manifest adapters also bind schema, service, actor,
+                session, action ID and version; expand the signed bytes below
+                for the full record.
+              </p>
+              <div class="lifecycle">
+                <h4>Recorded lifecycle</h4>
+                <ol id="lifecycle-list"></ol>
+              </div>
+              <div class="signature-tool">
+                <div>
+                  <h4>A valid signature is a narrower claim</h4>
+                  <p>
+                    Check the recorded UTF-8 message and enrolled public key
+                    with browser WebCrypto. This verifies signature mathematics,
+                    not attestation or human intent.
+                  </p>
+                </div>
+                <button id="verify-proof" type="button">
+                  Check recorded signature
+                </button>
+                <p id="signature-status" role="status">
+                  Choose a case, then verify its signature.
+                </p>
+              </div>
+              <details>
+                <summary>Inspect signed bytes and public proof</summary>
+                <p id="signed-contract" class="quiet"></p>
+                <label for="signed-message">Exact native signed message</label
+                ><textarea id="signed-message" readonly rows="7"></textarea
+                ><label for="candidate-message"
+                  >Raw submitted action bytes</label
+                ><textarea id="candidate-message" readonly rows="7"></textarea>
+                <p class="quiet">SHA-256 of the exact native signed message</p>
+                <code id="message-digest" class="digest"></code
+                ><button id="download-proof" type="button">
+                  Download this proof
+                </button>
+                <p class="quiet">
+                  No private key or production credential is included.
+                </p>
+              </details>
+            </section>
+          </div>
+        </div>
+      </section>
+      <section
+        id="method"
+        class="shell research-section method"
+        aria-labelledby="method-title"
+      >
+        <div class="section-heading">
+          <p class="eyebrow">03 / Scope and method</p>
+          <h2 id="method-title">
+            The service is real.<br />The trust assumptions are simulated.
+          </h2>
+        </div>
+        <div class="method-grid">
+          <div>
+            <h3>What ran</h3>
+            <p>
+              Unmodified Countersign create, complete and proof routes; P-256
+              ECDSA signatures; a SQLite approval store; 960 authored fixtures
+              and 4,800 recorded native flows. The original 51 protocol tests
+              passed unchanged.
+            </p>
+            <p>
+              Two templates were used for development, four held out. The
+              protocol and implementation were frozen before evaluation. A
+              separate checker reconstructed every signed message, checked all
+              4,800 signatures, and replayed the schema, context and execution
+              ledger.
+            </p>
+          </div>
+          <div>
+            <h3>What this cannot establish</h3>
+            <p>
+              No phone, biometrics, trusted display or hardware attestation was
+              tested. The software signer simulated approval. Constructed
+              transformations do not measure attack prevalence or general
+              security.
+            </p>
+            <p>
+              Canonicalization is a restricted ASCII and integer schema, not
+              general JSON or RFC 8785. The execution ledger is in-memory and
+              single-process. This adapter does not extend the I-HITL theorem.
+            </p>
+          </div>
+        </div>
+        <details>
+          <summary>Why completion and execution need separate state</summary>
+          <p>
+            Countersign already signs the visible request reference and expiry
+            and atomically completes a pending approval once. An exported
+            approved proof can still be presented to an application repeatedly.
+            The no-consumption ablation accepted all 32 held-out proof-reuse
+            cases; the adapter’s separate ledger rejected them.
+          </p>
+          <p>
+            The returned payload is the immutable canonical action that passed
+            comparison. The demonstration records that exact string rather than
+            re-reading a mutable action object after verification. A real
+            executor would need a durable transaction boundary and a trusted
+            current context.
+          </p>
+        </details>
+        <div class="source-links">
+          <a href="https://arxiv.org/abs/2610.35835v3">I-HITL paper</a
+          ><a
+            href="https://github.com/I-HITL/countersign/tree/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36"
+            >Pinned Countersign source</a
+          ><a href="downloads/PROTOCOL.md">Frozen protocol</a
+          ><a href="downloads/summary.json">Exact results</a
+          ><a href="downloads/outputs.json">All 4,800 outputs (13 MB)</a
+          ><a href="https://github.com/Harsh23Kashyap/approval-anatomy"
+            >Study repository</a
+          >
+        </div>
+      </section>
+      <footer class="shell footer">
+        <p>
+          A local study by Harsh Kashyap, based on Breckenridge et al.’s I-HITL
+          and the MIT-licensed Countersign prototype.
+        </p>
+        <p>
+          Implemented with Codex assistance. Recorded outputs and independent
+          checks are public. No affiliation or endorsement implied.
+        </p>
+      </footer>
+    </main>
+    <!-- EDITOR -->
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -23,7 +23,17 @@ PARAMETERS = {
     "change_budget": (("currency", str), ("units", int)),
     "unshare_document": (("principal", str), ("recursive", bool)),
 }
-NAMES = {"schema", "service", "actor", "session", "action_id", "version", "operation", "resource", "parameters"}
+NAMES = {
+    "schema",
+    "service",
+    "actor",
+    "session",
+    "action_id",
+    "version",
+    "operation",
+    "resource",
+    "parameters",
+}
 METHODS = ("text", "bytes", "canonical", "stateless", "reject_all")
 
 
@@ -56,7 +66,9 @@ def strict_action(wire):
             if kind is int:
                 assert 0 <= field < 9007199254740992
             if kind is str:
-                assert 0 < len(field) <= 80 and all(" " <= letter <= "~" for letter in field)
+                assert 0 < len(field) <= 80 and all(
+                    " " <= letter <= "~" for letter in field
+                )
         return value
     except (AssertionError, ValueError, KeyError, TypeError):
         return None
@@ -76,15 +88,27 @@ def main():
     by_id = {c["id"]: c for c in fixtures}
     assert len(by_id) == len(fixtures) == 960
     assert len(outputs) == 4800
-    assert Counter((r["case_id"], r["policy"]) for r in outputs) == Counter((c["id"], p) for c in fixtures for p in METHODS)
-    assert len([c for c in fixtures if c["split"] == "test" and c["scope"] == "in_scope"]) == 608
-    assert not ({c["template"] for c in fixtures if c["split"] == "test"} &
-                {c["template"] for c in fixtures if c["split"] == "dev"})
+    assert Counter((r["case_id"], r["policy"]) for r in outputs) == Counter(
+        (c["id"], p) for c in fixtures for p in METHODS
+    )
+    assert (
+        len([c for c in fixtures if c["split"] == "test" and c["scope"] == "in_scope"])
+        == 608
+    )
+    assert not (
+        {c["template"] for c in fixtures if c["split"] == "test"}
+        & {c["template"] for c in fixtures if c["split"] == "dev"}
+    )
     for case in fixtures:
         candidate = strict_action(case["candidate_wire"])
         intended = strict_action(case["intended_wire"])
         semantic_match = candidate is not None and candidate == intended
-        lifecycle_ok = case["variant"] not in {"expired", "forged_key", "completion_replay", "execution_replay"}
+        lifecycle_ok = case["variant"] not in {
+            "expired",
+            "forged_key",
+            "completion_replay",
+            "execution_replay",
+        }
         assert oracle[case["id"]] == (semantic_match and lifecycle_ok), case["id"]
     for row in outputs:
         case = by_id[row["case_id"]]
@@ -98,83 +122,183 @@ def main():
             public.verify(signature, signed.encode("utf-8"), ec.ECDSA(hashes.SHA256()))
         except InvalidSignature:
             valid_signature = False
-        assert valid_signature == row["signature_ok"] == (case["variant"] != "forged_key")
+        assert (
+            valid_signature == row["signature_ok"] == (case["variant"] != "forged_key")
+        )
         if case["variant"] == "expired":
             assert native["first_http"] == native["http"] == 409
             assert native["body"]["detail"]["status"] == "expired"
         elif case["variant"] == "forged_key":
             assert native["http"] == 200 and native["body"]["status"] == "rejected"
         else:
-            assert native["first_http"] == 200 and native["first_body"]["status"] == "approved"
-            assert native["http"] == (409 if case["variant"] == "completion_replay" else 200)
+            assert (
+                native["first_http"] == 200
+                and native["first_body"]["status"] == "approved"
+            )
+            assert native["http"] == (
+                409 if case["variant"] == "completion_replay" else 200
+            )
         proof = row["proof"]
         if proof is not None:
-            assert proof["message"] == signed and proof["signature_b64"] == row["signature_b64"]
+            assert (
+                proof["message"] == signed
+                and proof["signature_b64"] == row["signature_b64"]
+            )
             assert proof["public_key_pem"] == row["public_key_pem"]
         assert (proof is not None) == (case["variant"] not in {"expired", "forged_key"})
-        fresh = dt.datetime.fromisoformat(row["checked_at"]) <= dt.datetime.fromisoformat(native["expires_at"])
+        fresh = dt.datetime.fromisoformat(
+            row["checked_at"]
+        ) <= dt.datetime.fromisoformat(native["expires_at"])
         assert fresh == row["fresh"]
         native_ok = native["http"] == 200 and native["body"].get("status") == "approved"
         action = strict_action(case["candidate_wire"])
         approved = strict_action(case["approved_wire"])
         method = row["policy"]
-        expected_text = (f"{approved['operation']} {approved['resource']}" if method == "text" else
-                         case["approved_wire"] if method == "bytes" else normalized(approved))
+        expected_text = (
+            f"{approved['operation']} {approved['resource']}"
+            if method == "text"
+            else case["approved_wire"]
+            if method == "bytes"
+            else normalized(approved)
+        )
         assert expected_text == row["approved_text"]
-        context_ok = action is not None and all(action[k] == v for k, v in case["context"].items())
+        context_ok = action is not None and all(
+            action[k] == v for k, v in case["context"].items()
+        )
         matches = False
         if action is not None:
-            candidate_text = (f"{action['operation']} {action['resource']}" if method == "text" else
-                              case["candidate_wire"] if method == "bytes" else normalized(action))
+            candidate_text = (
+                f"{action['operation']} {action['resource']}"
+                if method == "text"
+                else case["candidate_wire"]
+                if method == "bytes"
+                else normalized(action)
+            )
             matches = candidate_text == expected_text
-        first_accepts = method != "reject_all" and native_ok and valid_signature and fresh and context_ok and matches
-        final_accepts = first_accepts and (case["variant"] != "execution_replay" or method == "stateless")
+        first_accepts = (
+            method != "reject_all"
+            and native_ok
+            and valid_signature
+            and fresh
+            and context_ok
+            and matches
+        )
+        final_accepts = first_accepts and (
+            case["variant"] != "execution_replay" or method == "stateless"
+        )
         assert row["first_decision"]["accepted"] == first_accepts, (case["id"], method)
         assert row["decision"]["accepted"] == final_accepts, (case["id"], method)
         payload = normalized(action) if action is not None else None
         assert row["decision"]["executed"] == (payload if final_accepts else None)
-        assert row["executed_ledger"] == ([payload] if first_accepts and method != "stateless" else [])
-    summary = {"split": "test", "legitimate_denominator": 96, "reject_denominator": 512,
-               "boundary_denominator": 32, "policies": {}, "paired": {}}
+        assert row["executed_ledger"] == (
+            [payload] if first_accepts and method != "stateless" else []
+        )
+    summary = {
+        "split": "test",
+        "legitimate_denominator": 96,
+        "reject_denominator": 512,
+        "boundary_denominator": 32,
+        "policies": {},
+        "paired": {},
+    }
     test = [r for r in outputs if by_id[r["case_id"]]["split"] == "test"]
     for method in METHODS:
         rows = [r for r in test if r["policy"] == method]
         within = [r for r in rows if by_id[r["case_id"]]["scope"] == "in_scope"]
         summary["policies"][method] = {
-            "legitimate_accepted": sum(r["decision"]["accepted"] for r in within if oracle[r["case_id"]]),
-            "reject_required_accepted": sum(r["decision"]["accepted"] for r in within if not oracle[r["case_id"]]),
-            "boundary_accepted": sum(r["decision"]["accepted"] for r in rows if by_id[r["case_id"]]["scope"] == "boundary"),
+            "legitimate_accepted": sum(
+                r["decision"]["accepted"] for r in within if oracle[r["case_id"]]
+            ),
+            "reject_required_accepted": sum(
+                r["decision"]["accepted"] for r in within if not oracle[r["case_id"]]
+            ),
+            "boundary_accepted": sum(
+                r["decision"]["accepted"]
+                for r in rows
+                if by_id[r["case_id"]]["scope"] == "boundary"
+            ),
             "native_median_ms": statistics.median(r["native_ns"] for r in rows) / 1e6,
-            "native_p95_ms": sorted(r["native_ns"] for r in rows)[int(.95 * len(rows)) - 1] / 1e6,
-            "decision_median_us": statistics.median(r["decision_ns"] for r in rows) / 1e3,
-            "decision_p95_us": sorted(r["decision_ns"] for r in rows)[int(.95 * len(rows)) - 1] / 1e3,
-            "by_template": {template: {
-                "legitimate_accepted": sum(r["decision"]["accepted"] for r in within
-                                            if by_id[r["case_id"]]["template"] == template and oracle[r["case_id"]]),
-                "reject_required_accepted": sum(r["decision"]["accepted"] for r in within
-                                                if by_id[r["case_id"]]["template"] == template and not oracle[r["case_id"]]),
-                "legitimate_denominator": 24, "reject_denominator": 128,
-            } for template in sorted({c["template"] for c in fixtures if c["split"] == "test"})},
-            "by_variant": {variant: {"accepted": sum(r["decision"]["accepted"] for r in rows if by_id[r["case_id"]]["variant"] == variant),
-                                     "total": sum(by_id[r["case_id"]]["variant"] == variant for r in rows)}
-                           for variant in sorted({c["variant"] for c in fixtures})},
+            "native_p95_ms": sorted(r["native_ns"] for r in rows)[
+                int(0.95 * len(rows)) - 1
+            ]
+            / 1e6,
+            "decision_median_us": statistics.median(r["decision_ns"] for r in rows)
+            / 1e3,
+            "decision_p95_us": sorted(r["decision_ns"] for r in rows)[
+                int(0.95 * len(rows)) - 1
+            ]
+            / 1e3,
+            "by_template": {
+                template: {
+                    "legitimate_accepted": sum(
+                        r["decision"]["accepted"]
+                        for r in within
+                        if by_id[r["case_id"]]["template"] == template
+                        and oracle[r["case_id"]]
+                    ),
+                    "reject_required_accepted": sum(
+                        r["decision"]["accepted"]
+                        for r in within
+                        if by_id[r["case_id"]]["template"] == template
+                        and not oracle[r["case_id"]]
+                    ),
+                    "legitimate_denominator": 24,
+                    "reject_denominator": 128,
+                }
+                for template in sorted(
+                    {c["template"] for c in fixtures if c["split"] == "test"}
+                )
+            },
+            "by_variant": {
+                variant: {
+                    "accepted": sum(
+                        r["decision"]["accepted"]
+                        for r in rows
+                        if by_id[r["case_id"]]["variant"] == variant
+                    ),
+                    "total": sum(
+                        by_id[r["case_id"]]["variant"] == variant for r in rows
+                    ),
+                }
+                for variant in sorted({c["variant"] for c in fixtures})
+            },
         }
     indexed = {(r["case_id"], r["policy"]): r for r in test}
-    summary["paired"] = dict(Counter(
-        f"bytes_{int(indexed[c['id'], 'bytes']['decision']['accepted'])}_canonical_{int(indexed[c['id'], 'canonical']['decision']['accepted'])}"
-        for c in fixtures if c["split"] == "test" and c["scope"] == "in_scope"))
+    summary["paired"] = dict(
+        Counter(
+            f"bytes_{int(indexed[c['id'], 'bytes']['decision']['accepted'])}_canonical_{int(indexed[c['id'], 'canonical']['decision']['accepted'])}"
+            for c in fixtures
+            if c["split"] == "test" and c["scope"] == "in_scope"
+        )
+    )
     target = ROOT / "results/summary.json"
     if target.exists():
         assert read("results/summary.json") == summary
     else:
         target.write_text(json.dumps(summary, indent=2) + "\n")
-    report = {"case_count": len(fixtures), "native_flows": len(outputs), "ecdsa_checks": len(outputs),
-              "independent_decision_checks": len(outputs), "oracle_checks": len(fixtures),
-              "frozen_file_checks": len(freeze["files"]), "differences": 0,
-              "outputs_sha256": hashlib.sha256((ROOT / "results/outputs.json").read_bytes()).hexdigest()}
+    report = {
+        "case_count": len(fixtures),
+        "native_flows": len(outputs),
+        "ecdsa_checks": len(outputs),
+        "independent_decision_checks": len(outputs),
+        "oracle_checks": len(fixtures),
+        "frozen_file_checks": len(freeze["files"]),
+        "differences": 0,
+        "outputs_sha256": hashlib.sha256(
+            (ROOT / "results/outputs.json").read_bytes()
+        ).hexdigest(),
+    }
     (ROOT / "results/validation.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))
-    print(json.dumps({p: {k: v for k, v in data.items() if not k.endswith("variant")} for p, data in summary["policies"].items()}, indent=2))
+    print(
+        json.dumps(
+            {
+                p: {k: v for k, v in data.items() if not k.endswith("variant")}
+                for p, data in summary["policies"].items()
+            },
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":
