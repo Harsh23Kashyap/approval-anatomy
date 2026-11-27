@@ -10,3 +10,6 @@ website/dist/
 *.log
 .DS_Store
 sources/
+analysis/*
+!analysis/freeze.json
+!analysis/reading-coverage.json

@@ -1,0 +1,12 @@
+{
+  "started": "2026-11-27T23:13:53.952067+00:00",
+  "finished": "2026-11-27T23:14:26.683301+00:00",
+  "elapsed_seconds": 32.73016758300946,
+  "python": "3.14.7",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "fixtures": 960,
+  "decisions": 4800,
+  "exceptions": 0,
+  "freeze_sha256": "604c1b8319eb5f49366e7774a343598da51fd8a8b1c158d3202f81c0391d6c12"
+}

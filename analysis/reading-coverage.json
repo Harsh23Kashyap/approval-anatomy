@@ -1,0 +1,135 @@
+[
+  {
+    "path": "vendor/countersign/LICENSE",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/LICENSE",
+    "lines": 21,
+    "coverage": "read_to_EOF",
+    "sha256": "ae7508e3de521a14c7b71161ccb90fd5dd3b6f26b3c5a633b4454536796403b4"
+  },
+  {
+    "path": "vendor/countersign/README.md",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/README.md",
+    "lines": 46,
+    "coverage": "read_to_EOF",
+    "sha256": "d5ec97a6a1979e2aae17d6b3ee3e2d0f4649447896c906475471f9c9c1e38ead"
+  },
+  {
+    "path": "vendor/countersign/pyproject.toml",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/pyproject.toml",
+    "lines": 38,
+    "coverage": "read_to_EOF",
+    "sha256": "aa87b5732e2ad501792773faea842c45e312def29e79c351fd395795d48a8de4"
+  },
+  {
+    "path": "vendor/countersign/docs/SECURITY.md",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/docs/SECURITY.md",
+    "lines": 13,
+    "coverage": "read_to_EOF",
+    "sha256": "cc0baf8fcde761aeba3a4452b59b7d6d80980f4ec5b4a053b144b548f2be4b10"
+  },
+  {
+    "path": "vendor/countersign/service/app.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/app.py",
+    "lines": 701,
+    "coverage": "read_to_EOF",
+    "sha256": "7c4acd4acf23a742fe02ca6f3cb17e5620c504c9d64cbeba5c0007ccf431b3a9"
+  },
+  {
+    "path": "vendor/countersign/service/crypto.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/crypto.py",
+    "lines": 68,
+    "coverage": "read_to_EOF",
+    "sha256": "5dede7fe009a9d5336256ff5d7cc0d37bc109e681b0e5f1bb0dd90f2ef6fa5ad"
+  },
+  {
+    "path": "vendor/countersign/service/models.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/models.py",
+    "lines": 227,
+    "coverage": "read_to_EOF",
+    "sha256": "ab881ba434cd8a54ae48e39c88bd6813411e60068b1bb92215b45c01059c2a4d"
+  },
+  {
+    "path": "vendor/countersign/service/store.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/store.py",
+    "lines": 385,
+    "coverage": "read_to_EOF",
+    "sha256": "8449fd426876bb7b5c71675ece328472de984683013c0ff6fbd980e2a9ec243f"
+  },
+  {
+    "path": "vendor/countersign/service/config.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/config.py",
+    "lines": 257,
+    "coverage": "read_to_EOF",
+    "sha256": "fb91cec2ba64d72e709ea44d48ef96a4d900475a89d8a719742fb614264af639"
+  },
+  {
+    "path": "vendor/countersign/service/integrity.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/integrity.py",
+    "lines": 184,
+    "coverage": "read_to_EOF",
+    "sha256": "5db6f215bf68ab9715f3633d789d27a6d83ca908a8c2eb451a6f92bbc928e69d"
+  },
+  {
+    "path": "vendor/countersign/service/attestation/__init__.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/attestation/__init__.py",
+    "lines": 38,
+    "coverage": "read_to_EOF",
+    "sha256": "66097d2e7cb8c5dae875c943cc38117b7e7852f807cce7f75c141e0e1b8d4c57"
+  },
+  {
+    "path": "vendor/countersign/service/attestation/base.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/attestation/base.py",
+    "lines": 7,
+    "coverage": "read_to_EOF",
+    "sha256": "f61327041c956fba50759399d3794f258f6bb7e7b4fc617528562be91bdc2c96"
+  },
+  {
+    "path": "vendor/countersign/service/attestation/android.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/attestation/android.py",
+    "lines": 385,
+    "coverage": "read_to_EOF",
+    "sha256": "5faabb12b1f37656d8f78ac3bba2cc07e1aa2a3f6c9ad956a24b823e96356fc6"
+  },
+  {
+    "path": "vendor/countersign/service/attestation/ios.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/attestation/ios.py",
+    "lines": 170,
+    "coverage": "read_to_EOF",
+    "sha256": "622fad7bb4086b60427dfad4d7979a7d8094caf6fc49cd01e210c58fc723fa22"
+  },
+  {
+    "path": "vendor/countersign/service/attestation/ledger.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/attestation/ledger.py",
+    "lines": 137,
+    "coverage": "read_to_EOF",
+    "sha256": "c93394b9bae46e74e7f4e9c8750f247c6c81dc51755345912d2e58f4f515723a"
+  },
+  {
+    "path": "vendor/countersign/service/static/demo.html",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/service/static/demo.html",
+    "lines": 217,
+    "coverage": "read_to_EOF",
+    "sha256": "96d9768d75fd36c5de6d44f3065494d77e9cf0023066b85f869ba2f9a48374c0"
+  },
+  {
+    "path": "vendor/countersign/tests/conftest.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/tests/conftest.py",
+    "lines": 18,
+    "coverage": "read_to_EOF",
+    "sha256": "b301f4192793666c8a484dd732a0dc5898100106cda4525012437b8ce52011fe"
+  },
+  {
+    "path": "vendor/countersign/tests/test_protocol.py",
+    "source": "https://github.com/I-HITL/countersign/blob/c25ebdb6a4f7fe3a0cef426b9ad398d649073d36/tests/test_protocol.py",
+    "lines": 818,
+    "coverage": "read_to_EOF",
+    "sha256": "d0720837185ad6c85865db90c0a0258bd1eb6ed6b2098622e775eed9dd2afce6"
+  },
+  {
+    "path": "papers/i-hitl-v3.pdf",
+    "source": "https://arxiv.org/pdf/2610.35835v3",
+    "coverage": "all23pages_text_lines1-1472_read_to_EOF",
+    "sha256": "3660210accc46aab4f06ead50361574335ccb1747ee54137dd48b6688657cb79",
+    "redistributed": false
+  }
+]

@@ -1,0 +1,598 @@
+{
+  "split": "test",
+  "legitimate_denominator": 96,
+  "reject_denominator": 512,
+  "boundary_denominator": 32,
+  "policies": {
+    "text": {
+      "legitimate_accepted": 96,
+      "reject_required_accepted": 224,
+      "boundary_accepted": 32,
+      "native_median_ms": 5.3241245,
+      "native_p95_ms": 9.464291,
+      "decision_median_us": 74.792,
+      "decision_p95_us": 141.291,
+      "by_template": {
+        "change_budget": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 56,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "export_report": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 56,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "schedule_job": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 56,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "unshare_document": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 56,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        }
+      },
+      "by_variant": {
+        "action_id": {
+          "accepted": 32,
+          "total": 32
+        },
+        "actor": {
+          "accepted": 32,
+          "total": 32
+        },
+        "completion_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "duplicate_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "execution_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "expired": {
+          "accepted": 0,
+          "total": 32
+        },
+        "forged_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "identical": {
+          "accepted": 32,
+          "total": 32
+        },
+        "key_order": {
+          "accepted": 32,
+          "total": 32
+        },
+        "operation": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_1": {
+          "accepted": 32,
+          "total": 32
+        },
+        "parameter_2": {
+          "accepted": 32,
+          "total": 32
+        },
+        "resource": {
+          "accepted": 0,
+          "total": 32
+        },
+        "service": {
+          "accepted": 32,
+          "total": 32
+        },
+        "session": {
+          "accepted": 32,
+          "total": 32
+        },
+        "signer_subverted": {
+          "accepted": 32,
+          "total": 32
+        },
+        "stale_version": {
+          "accepted": 32,
+          "total": 32
+        },
+        "unknown_field": {
+          "accepted": 0,
+          "total": 32
+        },
+        "whitespace": {
+          "accepted": 32,
+          "total": 32
+        },
+        "wrong_type": {
+          "accepted": 0,
+          "total": 32
+        }
+      }
+    },
+    "bytes": {
+      "legitimate_accepted": 32,
+      "reject_required_accepted": 0,
+      "boundary_accepted": 32,
+      "native_median_ms": 5.369792,
+      "native_p95_ms": 9.809084,
+      "decision_median_us": 53.5835,
+      "decision_p95_us": 130.0,
+      "by_template": {
+        "change_budget": {
+          "legitimate_accepted": 8,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "export_report": {
+          "legitimate_accepted": 8,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "schedule_job": {
+          "legitimate_accepted": 8,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "unshare_document": {
+          "legitimate_accepted": 8,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        }
+      },
+      "by_variant": {
+        "action_id": {
+          "accepted": 0,
+          "total": 32
+        },
+        "actor": {
+          "accepted": 0,
+          "total": 32
+        },
+        "completion_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "duplicate_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "execution_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "expired": {
+          "accepted": 0,
+          "total": 32
+        },
+        "forged_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "identical": {
+          "accepted": 32,
+          "total": 32
+        },
+        "key_order": {
+          "accepted": 0,
+          "total": 32
+        },
+        "operation": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_1": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_2": {
+          "accepted": 0,
+          "total": 32
+        },
+        "resource": {
+          "accepted": 0,
+          "total": 32
+        },
+        "service": {
+          "accepted": 0,
+          "total": 32
+        },
+        "session": {
+          "accepted": 0,
+          "total": 32
+        },
+        "signer_subverted": {
+          "accepted": 32,
+          "total": 32
+        },
+        "stale_version": {
+          "accepted": 0,
+          "total": 32
+        },
+        "unknown_field": {
+          "accepted": 0,
+          "total": 32
+        },
+        "whitespace": {
+          "accepted": 0,
+          "total": 32
+        },
+        "wrong_type": {
+          "accepted": 0,
+          "total": 32
+        }
+      }
+    },
+    "canonical": {
+      "legitimate_accepted": 96,
+      "reject_required_accepted": 0,
+      "boundary_accepted": 32,
+      "native_median_ms": 5.422479,
+      "native_p95_ms": 9.712625,
+      "decision_median_us": 66.292,
+      "decision_p95_us": 138.833,
+      "by_template": {
+        "change_budget": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "export_report": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "schedule_job": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "unshare_document": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        }
+      },
+      "by_variant": {
+        "action_id": {
+          "accepted": 0,
+          "total": 32
+        },
+        "actor": {
+          "accepted": 0,
+          "total": 32
+        },
+        "completion_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "duplicate_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "execution_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "expired": {
+          "accepted": 0,
+          "total": 32
+        },
+        "forged_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "identical": {
+          "accepted": 32,
+          "total": 32
+        },
+        "key_order": {
+          "accepted": 32,
+          "total": 32
+        },
+        "operation": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_1": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_2": {
+          "accepted": 0,
+          "total": 32
+        },
+        "resource": {
+          "accepted": 0,
+          "total": 32
+        },
+        "service": {
+          "accepted": 0,
+          "total": 32
+        },
+        "session": {
+          "accepted": 0,
+          "total": 32
+        },
+        "signer_subverted": {
+          "accepted": 32,
+          "total": 32
+        },
+        "stale_version": {
+          "accepted": 0,
+          "total": 32
+        },
+        "unknown_field": {
+          "accepted": 0,
+          "total": 32
+        },
+        "whitespace": {
+          "accepted": 32,
+          "total": 32
+        },
+        "wrong_type": {
+          "accepted": 0,
+          "total": 32
+        }
+      }
+    },
+    "stateless": {
+      "legitimate_accepted": 96,
+      "reject_required_accepted": 32,
+      "boundary_accepted": 32,
+      "native_median_ms": 5.4262915,
+      "native_p95_ms": 9.627209,
+      "decision_median_us": 65.979,
+      "decision_p95_us": 138.166,
+      "by_template": {
+        "change_budget": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 8,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "export_report": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 8,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "schedule_job": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 8,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "unshare_document": {
+          "legitimate_accepted": 24,
+          "reject_required_accepted": 8,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        }
+      },
+      "by_variant": {
+        "action_id": {
+          "accepted": 0,
+          "total": 32
+        },
+        "actor": {
+          "accepted": 0,
+          "total": 32
+        },
+        "completion_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "duplicate_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "execution_replay": {
+          "accepted": 32,
+          "total": 32
+        },
+        "expired": {
+          "accepted": 0,
+          "total": 32
+        },
+        "forged_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "identical": {
+          "accepted": 32,
+          "total": 32
+        },
+        "key_order": {
+          "accepted": 32,
+          "total": 32
+        },
+        "operation": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_1": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_2": {
+          "accepted": 0,
+          "total": 32
+        },
+        "resource": {
+          "accepted": 0,
+          "total": 32
+        },
+        "service": {
+          "accepted": 0,
+          "total": 32
+        },
+        "session": {
+          "accepted": 0,
+          "total": 32
+        },
+        "signer_subverted": {
+          "accepted": 32,
+          "total": 32
+        },
+        "stale_version": {
+          "accepted": 0,
+          "total": 32
+        },
+        "unknown_field": {
+          "accepted": 0,
+          "total": 32
+        },
+        "whitespace": {
+          "accepted": 32,
+          "total": 32
+        },
+        "wrong_type": {
+          "accepted": 0,
+          "total": 32
+        }
+      }
+    },
+    "reject_all": {
+      "legitimate_accepted": 0,
+      "reject_required_accepted": 0,
+      "boundary_accepted": 0,
+      "native_median_ms": 5.39475,
+      "native_p95_ms": 9.496875,
+      "decision_median_us": 2.416,
+      "decision_p95_us": 3.584,
+      "by_template": {
+        "change_budget": {
+          "legitimate_accepted": 0,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "export_report": {
+          "legitimate_accepted": 0,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "schedule_job": {
+          "legitimate_accepted": 0,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        },
+        "unshare_document": {
+          "legitimate_accepted": 0,
+          "reject_required_accepted": 0,
+          "legitimate_denominator": 24,
+          "reject_denominator": 128
+        }
+      },
+      "by_variant": {
+        "action_id": {
+          "accepted": 0,
+          "total": 32
+        },
+        "actor": {
+          "accepted": 0,
+          "total": 32
+        },
+        "completion_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "duplicate_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "execution_replay": {
+          "accepted": 0,
+          "total": 32
+        },
+        "expired": {
+          "accepted": 0,
+          "total": 32
+        },
+        "forged_key": {
+          "accepted": 0,
+          "total": 32
+        },
+        "identical": {
+          "accepted": 0,
+          "total": 32
+        },
+        "key_order": {
+          "accepted": 0,
+          "total": 32
+        },
+        "operation": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_1": {
+          "accepted": 0,
+          "total": 32
+        },
+        "parameter_2": {
+          "accepted": 0,
+          "total": 32
+        },
+        "resource": {
+          "accepted": 0,
+          "total": 32
+        },
+        "service": {
+          "accepted": 0,
+          "total": 32
+        },
+        "session": {
+          "accepted": 0,
+          "total": 32
+        },
+        "signer_subverted": {
+          "accepted": 0,
+          "total": 32
+        },
+        "stale_version": {
+          "accepted": 0,
+          "total": 32
+        },
+        "unknown_field": {
+          "accepted": 0,
+          "total": 32
+        },
+        "whitespace": {
+          "accepted": 0,
+          "total": 32
+        },
+        "wrong_type": {
+          "accepted": 0,
+          "total": 32
+        }
+      }
+    }
+  },
+  "paired": {
+    "bytes_1_canonical_1": 32,
+    "bytes_0_canonical_1": 64,
+    "bytes_0_canonical_0": 512
+  }
+}

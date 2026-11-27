@@ -1,0 +1,10 @@
+{
+  "case_count": 960,
+  "native_flows": 4800,
+  "ecdsa_checks": 4800,
+  "independent_decision_checks": 4800,
+  "oracle_checks": 960,
+  "frozen_file_checks": 26,
+  "differences": 0,
+  "outputs_sha256": "3d5c2da6e0e8ce3db9607c48830b37788e925a1cdcd37f62d6cdcb97ac45638c"
+}
