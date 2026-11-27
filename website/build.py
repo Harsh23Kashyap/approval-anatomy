@@ -59,7 +59,7 @@ for i, (policy, name) in enumerate(labels.items()):
         f'<text class="chart-label" x="0" y="{y + 16}">{name}</text><rect class="chart-track" x="216" y="{y}" width="190" height="20" rx="2"/><rect class="chart-good" x="216" y="{y}" width="{190 * good / 96:.3f}" height="20" rx="2"/><text class="chart-value" x="424" y="{y + 16}">{good}</text><rect class="chart-track" x="500" y="{y}" width="190" height="20" rx="2"/><rect class="chart-bad" x="500" y="{y}" width="{190 * bad / 512:.3f}" height="20" rx="2"/><text class="chart-value" x="708" y="{y + 16}">{bad}</text>'
     )
     mobile.append(
-        f'<div class="mobile-result"><h4>{name}</h4><p>{good}/96 legitimate kept · {bad}/512 wrong accepts</p><div class="mobile-track" aria-hidden="true"><span style="transform:scaleX({good / 96})"></span></div></div>'
+        f'<div class="mobile-result"><h3>{name}</h3><p>{good}/96 legitimate kept · {bad}/512 wrong accepts</p><div class="mobile-track" aria-hidden="true"><span style="transform:scaleX({good / 96})"></span></div></div>'
     )
     rows.append(
         f'<tr><th scope="row">{html.escape(name)}</th><td>{good}/96</td><td>{bad}/512</td><td>{boundary}/32</td></tr>'

@@ -954,7 +954,8 @@ textarea {
     display: grid;
     gap: 24px;
   }
-  .mobile-result h4 {
+  .mobile-result h3 {
+    font-size: calc(16px * var(--font-scale));
     margin-bottom: 4px;
   }
   .mobile-result p {

@@ -21,6 +21,7 @@ Total 20/24. Scores describe observed craft and coverage, not WCAG certification
 - Raised dark input/control boundaries to 3.458:1 on the panel surface. Text pairs measured at least 5.361:1 among the declared content roles.
 - Reused the full-viewport native source dialog, exact ui-page-styles ownership, 44px toolbar buttons, nonsquashed SVGs and phone 200% header wrapping.
 - Made source line numbers legible (#a6adc8 against #181825) during the manual incomplete-node review. They remain decorative/aria-hidden; their overlap still prevents automatic contrast resolution.
+- Official mobile PageSpeed caught a heading skip in the small-screen summary. Adapter headings now use h3 after the results h2, with the same visual size.
 - Added visible Codex assistance credit. No invented authorship, project duration, novelty, affiliations or outcomes.
 
 ## Evidence limits
