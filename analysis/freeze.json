@@ -1,0 +1,32 @@
+{
+  "frozen_at": "2026-11-27T23:12:57.538858+00:00",
+  "upstream_revision": "c25ebdb6a4f7fe3a0cef426b9ad398d649073d36",
+  "files": {
+    "PROTOCOL.md": "f1e1ec7a85902bb157f45c74c037c809dc20d8bab703795567502a964287364c",
+    "scripts/binding.py": "52da098be05c97e234965901c898d78d1312776a8325fb4253df683780f0eecd",
+    "scripts/fixtures.py": "2b4f0f32ddd9733df65a87795827270f081ccc4f41da5ebe3bc0a2e73b75f92a",
+    "scripts/study.py": "79d4c3aa1e7f7dc29983f611281557fd92184b7131c565ec420fe4c638f525f5",
+    "results/fixtures.json": "030d866eca12456a6286e5f26ca47633eaae1dcc653b2a84eecd49357d470848",
+    "results/oracle.json": "a24c90ac2d602fdaccfb847ac344325b594b90656a42e9e3e0e9b8e2dd10dd06",
+    "vendor/countersign/LICENSE": "ae7508e3de521a14c7b71161ccb90fd5dd3b6f26b3c5a633b4454536796403b4",
+    "vendor/countersign/README.md": "d5ec97a6a1979e2aae17d6b3ee3e2d0f4649447896c906475471f9c9c1e38ead",
+    "vendor/countersign/attestation_roots/apple_app_attestation_root.pem": "c778d09ac341f7fd9f8f3b19e2b815af6aed4ad4490e1e92c05cb355212a5013",
+    "vendor/countersign/attestation_roots/ledger_root_of_trust.txt": "ec9d64d18faed7e0d85e81d231b1371f7ad02c3fef386b65650bf62c52350a11",
+    "vendor/countersign/docs/SECURITY.md": "cc0baf8fcde761aeba3a4452b59b7d6d80980f4ec5b4a053b144b548f2be4b10",
+    "vendor/countersign/pyproject.toml": "aa87b5732e2ad501792773faea842c45e312def29e79c351fd395795d48a8de4",
+    "vendor/countersign/service/app.py": "7c4acd4acf23a742fe02ca6f3cb17e5620c504c9d64cbeba5c0007ccf431b3a9",
+    "vendor/countersign/service/attestation/__init__.py": "66097d2e7cb8c5dae875c943cc38117b7e7852f807cce7f75c141e0e1b8d4c57",
+    "vendor/countersign/service/attestation/android.py": "5faabb12b1f37656d8f78ac3bba2cc07e1aa2a3f6c9ad956a24b823e96356fc6",
+    "vendor/countersign/service/attestation/base.py": "f61327041c956fba50759399d3794f258f6bb7e7b4fc617528562be91bdc2c96",
+    "vendor/countersign/service/attestation/ios.py": "622fad7bb4086b60427dfad4d7979a7d8094caf6fc49cd01e210c58fc723fa22",
+    "vendor/countersign/service/attestation/ledger.py": "c93394b9bae46e74e7f4e9c8750f247c6c81dc51755345912d2e58f4f515723a",
+    "vendor/countersign/service/config.py": "fb91cec2ba64d72e709ea44d48ef96a4d900475a89d8a719742fb614264af639",
+    "vendor/countersign/service/crypto.py": "5dede7fe009a9d5336256ff5d7cc0d37bc109e681b0e5f1bb0dd90f2ef6fa5ad",
+    "vendor/countersign/service/integrity.py": "5db6f215bf68ab9715f3633d789d27a6d83ca908a8c2eb451a6f92bbc928e69d",
+    "vendor/countersign/service/models.py": "ab881ba434cd8a54ae48e39c88bd6813411e60068b1bb92215b45c01059c2a4d",
+    "vendor/countersign/service/static/demo.html": "96d9768d75fd36c5de6d44f3065494d77e9cf0023066b85f869ba2f9a48374c0",
+    "vendor/countersign/service/store.py": "8449fd426876bb7b5c71675ece328472de984683013c0ff6fbd980e2a9ec243f",
+    "vendor/countersign/tests/conftest.py": "b301f4192793666c8a484dd732a0dc5898100106cda4525012437b8ce52011fe",
+    "vendor/countersign/tests/test_protocol.py": "d0720837185ad6c85865db90c0a0258bd1eb6ed6b2098622e775eed9dd2afce6"
+  }
+}

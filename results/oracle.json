@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "publish_note/0/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/0/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/0/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/0/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/0/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/1/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/1/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/1/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/1/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/2/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/2/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/2/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/2/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/3/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/3/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/3/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/3/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/4/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/4/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/4/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/4/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/5/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/5/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/5/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/5/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/6/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/6/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/6/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/6/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/identical",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/7/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/7/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "publish_note/7/resource",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/operation",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/service",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/actor",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/session",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/expired",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "publish_note/7/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/0/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/0/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/0/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/0/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/1/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/1/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/1/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/1/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/2/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/2/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/2/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/2/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/3/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/3/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/3/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/3/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/4/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/4/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/4/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/4/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/5/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/5/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/5/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/5/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/6/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/6/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/6/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/6/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/identical",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/7/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/7/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "grant_scope/7/resource",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/operation",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/service",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/actor",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/session",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/expired",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "grant_scope/7/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/0/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/0/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/0/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/0/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/1/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/1/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/1/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/1/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/2/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/2/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/2/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/2/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/3/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/3/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/3/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/3/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/4/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/4/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/4/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/4/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/5/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/5/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/5/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/5/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/6/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/6/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/6/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/6/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/identical",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/7/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/7/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "export_report/7/resource",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/operation",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/service",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/actor",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/session",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/expired",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "export_report/7/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/0/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/0/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/0/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/0/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/1/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/1/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/1/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/1/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/2/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/2/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/2/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/2/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/3/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/3/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/3/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/3/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/4/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/4/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/4/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/4/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/5/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/5/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/5/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/5/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/6/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/6/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/6/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/6/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/identical",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/7/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/7/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "schedule_job/7/resource",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/operation",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/service",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/actor",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/session",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/expired",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "schedule_job/7/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/0/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/0/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/0/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/0/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/1/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/1/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/1/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/1/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/2/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/2/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/2/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/2/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/3/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/3/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/3/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/3/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/4/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/4/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/4/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/4/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/5/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/5/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/5/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/5/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/6/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/6/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/6/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/6/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/identical",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/7/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/7/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "change_budget/7/resource",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/operation",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/service",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/actor",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/session",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/expired",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "change_budget/7/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/0/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/0/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/0/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/0/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/1/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/1/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/1/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/1/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/2/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/2/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/2/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/2/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/3/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/3/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/3/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/3/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/4/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/4/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/4/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/4/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/5/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/5/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/5/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/5/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/6/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/6/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/6/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/6/signer_subverted",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/identical",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/7/key_order",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/7/whitespace",
+    "should_accept": true
+  },
+  {
+    "id": "unshare_document/7/resource",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/parameter_1",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/parameter_2",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/operation",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/action_id",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/service",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/actor",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/session",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/stale_version",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/duplicate_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/unknown_field",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/wrong_type",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/expired",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/forged_key",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/completion_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/execution_replay",
+    "should_accept": false
+  },
+  {
+    "id": "unshare_document/7/signer_subverted",
+    "should_accept": false
+  }
+]
