@@ -60,3 +60,7 @@ Only the explicit reviewed public allowlist is published: own code/docs, constru
 ## Later visible-toolbar follow-up
 
 A whole-document native IAB axe run with WYSIWYG controls visible found and verified repairs for the editing-tools landmark, Heading select label and Font/Heading field contrast. The final scoped run has zero violations, 51 passing rules and nine incomplete contrast nodes. Incomplete SVG items and unperformed speech/print/full-formatting coverage remain explicit. This frontend utility repair follows the dated PageSpeed run above and is not a new performance measurement.
+
+## Primary editing actions at large text
+
+28 November2026: native IAB at390px and200% text verified Source, Save, Download and Cancel within the viewport, with Cancel activated natively. The title and action groups now wrap independently. The page measured390px. This geometry follow-up does not replace the separately dated axe and PageSpeed reports.
