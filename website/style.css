@@ -146,15 +146,18 @@ h4 {
 .skip {
   position: fixed;
   z-index: 20001;
-  top: -120px;
+  top: 16px;
   left: 16px;
   padding: 12px 20px;
   background: var(--accent);
   color: var(--accent-ink);
+
+  max-width: calc(100% - 32px);
+  transform: translateY(calc(-100% - 32px));
 }
 .skip:focus {
   top: 16px;
-}
+ transform: none; }
 .navigation {
   display: flex;
   align-items: center;
