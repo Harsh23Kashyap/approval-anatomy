@@ -34,6 +34,7 @@ def main():
         subprocess.run(['python3', str(temp / 'website/build.py')], check=True)
         assert digest(temp / 'website/data.json') == digest(ROOT / 'website/data.json')
         shutil.copytree(temp / 'website/dist', OUT / 'original')
+    (OUT / 'original/.nojekyll').unlink()  # Pages artifacts omit hidden files; this nested marker is unnecessary.
     shutil.copytree(ROOT / 'website/fonts', OUT / 'fonts')
     shutil.copyfile(ROOT / 'website/data.json', OUT / 'cases.json')
     for name in ['worksheet.mjs', 'worksheet-model.mjs']:
