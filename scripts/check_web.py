@@ -41,7 +41,7 @@ assert '<style id="ui-page-styles">' in source
 editor = (ROOT / "website/editor.html").read_text()
 assert "querySelector('head style')" not in editor
 assert 'getElementById("ui-page-styles")' in editor
-assert "independent" in source.lower()
+assert "Codex assistance" in source
 subset = json.loads((web / "data.json").read_text())
 raw = json.loads((ROOT / "results/outputs.json").read_text())
 indexed = {(r["case_id"], r["policy"]): r for r in raw}
