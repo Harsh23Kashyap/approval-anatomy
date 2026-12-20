@@ -9,6 +9,10 @@
     "website/template.html": {
       "before": "0bbd3bbb25aa1420827f8d6b5c75f1499e1b956cad13c744be32fc9edd0ddd74",
       "after": "6f8e87943089265665794176e48c5171187e8dc60d099a0776fcc31f440afa20"
+    },
+    "README.md": {
+      "before": "2443950d3ba4029ae68ce0d22a39eafe0b1737ed757b455aaf15ef4423ff3410",
+      "after": "b84fe59514645f82476eed01f920340bb4d214005ff98667c1779988a7741a8f"
     }
   }
 }

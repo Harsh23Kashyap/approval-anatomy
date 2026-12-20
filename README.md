@@ -12,6 +12,9 @@ The approval backend is actual pinned upstream FastAPI/P-256/SQLite code. Attest
 
 Python 3.14 was used; the pinned dependency set is in requirements.txt. With uv installed:
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 uv venv .venv
 uv pip install --python .venv/bin/python -r requirements.txt
