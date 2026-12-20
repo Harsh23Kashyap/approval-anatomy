@@ -1,0 +1,8 @@
+{
+  "baseline": "68f292291fc00d42b0e2a106245b5a50417ac833",
+  "files": {
+    ".github/workflows/pages.yml": "622f61e38c5097e290dbd8b349835ff6a7307ad9de9f5152c1859ce34386d702",
+    ".github/workflows/publish-upgrade.yml": "1b06e14e7f2b1f857ddb5d539617fac38ddad4111d6a4a01f7ba33aed6aeb0c3"
+  },
+  "scope": "Reviewed removal of legacy deployment jobs; exact original workflow bytes are restored in the disposable scientific validation checkout, without modifying evidence seals."
+}
